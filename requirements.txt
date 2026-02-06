@@ -1,0 +1,8 @@
+rich==13.7.0
+requests==2.31.0
+exifread==3.0.0
+folium==0.15.1
+beautifulsoup4==4.12.2
+python-dotenv
+python-whois
+dnspython
